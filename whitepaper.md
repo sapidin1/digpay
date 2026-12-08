@@ -97,6 +97,15 @@ DIGP has a **fixed total supply of 100,000,000 DIGP**. No additional DIGP can ev
 
 There is **no presale**. DIGP enters circulation only through mining conversion and the milestone-based market phases described in the roadmap.
 
+### 6.1 Lock and Vesting Schedule
+
+The following schedule was adopted on 8 December 2026, before any external funding, and is binding on the project:
+
+- **Liquidity pool (15%):** the LP position is **locked for 24 months** from the DEX listing date, with publicly verifiable lock proof. (Permanently burning the LP tokens remains available as a stronger end-state option.)
+- **Marketing & partnerships (10%):** **12-month linear vesting** from token launch, released in equal monthly instalments — the same horizon as the team allocation.
+- **Treasury (10%):** no vesting; instead, a **published spending policy** applies — treasury funds may be used only for audits, legal, infrastructure, operations, and partnership reserves, with periodic public usage reports.
+- **Extension rule:** any schedule above may only be **extended**, never shortened, and only by public announcement.
+
 ---
 
 ## 7. Levels and Referral Network
