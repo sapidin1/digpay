@@ -106,6 +106,22 @@ The following schedule was adopted on 8 December 2026, before any external fundi
 - **Treasury (10%):** no vesting; instead, a **published spending policy** applies — treasury funds may be used only for audits, legal, infrastructure, operations, and partnership reserves, with periodic public usage reports.
 - **Extension rule:** any schedule above may only be **extended**, never shortened, and only by public announcement.
 
+### 6.2 P2P Phase 1 — Locked Terms
+
+Adopted 8 December 2026, before any external funding, and binding on the project:
+
+| Tranche | DIGP offered | Price (USDT) | Raise if sold out |
+|---|---|---|---|
+| 1 | 2,000,000 | US$0.008 | US$16,000 |
+| 2 | 2,000,000 | US$0.012 | US$24,000 |
+| 3 | 1,000,000 | US$0.016 | US$16,000 |
+| **Total** | **5,000,000** | — | **US$56,000** |
+
+- **Total raise:** exactly **US$56,000** if fully sold, all of it funding the DEX entry.
+- **DEX opening price:** the price of the last tranche actually sold, with liquidity paired in proportion to the funds actually raised.
+- **No extension to sell out:** P2P Phase 1 closes when sold out or when its window closes for listing. Unsold DIGP goes to the **LP reserve** to deepen liquidity later — never sold outside the program and never burned.
+- **Buyer lock:** DIGP bought in P2P Phase 1 stays locked until P2P Phase 1 closes.
+
 ---
 
 ## 7. Levels and Referral Network
@@ -154,7 +170,7 @@ DigPay deliberately does not publish calendar deadlines. Each phase unlocks when
 |---|---|---|
 | 1. Web Mining (live) | Launch | Browser mining, boosts, daily ads & tasks, levels, 10-level referrals |
 | 2. App Readiness | Internal readiness | Privacy policy & terms, account deletion, Android app on the same backend (Play Store release announced only when user targets are met) |
-| 3. P2P Phase 1 | 500,000 – 1,000,000 active miners | In-app P2P trading in USDT at staged tranches; proceeds fund exchange entry |
+| 3. P2P Phase 1 | 500,000 – 1,000,000 active miners | In-app P2P trading in USDT — 5,000,000 DIGP at US$0.008 / US$0.012 / US$0.016 (target US$56,000, see §6.2); proceeds fund exchange entry |
 | 4. Exchange Listing | After P2P Phase 1 | DIGP listed on a decentralized exchange with the reserved liquidity pool |
 | 5. Open P2P | After listing | Open peer-to-peer market inside the app |
 | 6. Payments | After trading is stable | QRIS and wallet payments via licensed PJSP partners; PPOB services (mobile credit, data, electricity tokens, bills) via aggregator integration |
